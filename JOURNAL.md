@@ -2,6 +2,7 @@
 
 One line a day. The trip stays on the phone.
 
+- 2026-12-17 — BudVia PWA keeps the trip plan, bag and tickets privately on-device with no account.
 - 2026-12-16 — On-device BudVia PWA keeps the trip plan, bag and tickets privately with no account.
 - 2026-12-15 — On-device BudVia PWA keeps the trip plan, bag and tickets privately with no account.
 - 2026-12-14 — BudVia PWA keeps the trip plan, bag and tickets privately on-device with no account.
